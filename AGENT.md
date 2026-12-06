@@ -119,11 +119,13 @@ utility therefore already follows the palette — don't reach for other neutrals
 
 ## The hero simulation
 
-The hero figure is an `<iframe>` of the LCM simulator in its `?embed` mode. The scenes are the
+The hero figure is an `<iframe>` of a simulator in its `?embed` mode. The scenes are the
 `hero_simulations` list in `data.json` (`label`, `title`, `description`, `embed_url`);
 `setupHeroSimulation` in `script.js` builds the tabs, appends `theme=light|dark`, and sets the
 iframe `src` only after the page's own `load` event, so the simulator never delays the page.
-Only the LCM simulator has an embed mode; add one to another simulator before listing it here.
+All five simulators have an embed mode (LCMmodel, CCMModel, SILBOT, BlackHoleSearch: `?embed`, which plays
+when first seen; MobileAutomata: `<system>/?embed=1&autoplay=1`, which does not play without `autoplay=1`).
+Give every scene `loop=1`, and check a new scene at the figure's size (about 560 × 373) before listing it.
 
 ## Loading speed
 

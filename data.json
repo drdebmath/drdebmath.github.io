@@ -2020,6 +2020,30 @@
       "embed_url": "https://debasishpattanayak.com/LCMmodel/?embed&loop=1&algorithm=CircleFormation&robots=12&seed=7"
     },
     {
+      "label": "Black hole search",
+      "title": "Black hole search on a ring",
+      "description": "Five agents on an oriented ring locate the node that destroys every agent entering it, and some of them survive to report it.",
+      "embed_url": "https://debasishpattanayak.com/BlackHoleSearch/?embed&loop=1&algorithm=one_two_two&n=8&hole=4"
+    },
+    {
+      "label": "Programmable matter",
+      "title": "Filling a shaft with silent particles",
+      "description": "Particles that cannot communicate enter through one funnel and fill a narrow shaft, each reading only its twelve neighbouring cells.",
+      "embed_url": "https://debasishpattanayak.com/SILBOT/?embed&loop=1&scenario=shaft&detect_trapped=1&auto_complete=1&scheduler=synchronous"
+    },
+    {
+      "label": "Dispersion",
+      "title": "Dispersion on a graph",
+      "description": "Agents that start together at one node of an unknown graph spread out until every agent has a node of its own.",
+      "embed_url": "https://debasishpattanayak.com/CCMModel/?embed&loop=1&algorithm=rooted&family=random&nodes=14&agents=14&seed=7"
+    },
+    {
+      "label": "Treasure hunt",
+      "title": "Treasure hunt by exploration sequences",
+      "description": "One agent with no map follows exploration sequences of doubling length through the port numbers until it reaches the treasure.",
+      "embed_url": "https://debasishpattanayak.com/MobileAutomata/treasure/?embed=1&autoplay=1&loop=1"
+    },
+    {
       "label": "Gathering",
       "title": "Gathering at the centre of gravity",
       "description": "Each robot looks, computes the centre of gravity of the swarm, and moves towards it.",

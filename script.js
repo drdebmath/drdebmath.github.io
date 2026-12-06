@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
   setupDarkMode();
   setupGoToTopButton();
 
-  fetch("data.json?v=b002ff9560")
+  fetch("data.json?v=0a0a6523c6")
     .then((response) => response.json())
     .then((data) => {
       commonAuthors = data.common_authors || {};
