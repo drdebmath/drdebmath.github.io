@@ -999,6 +999,11 @@ export function getPrimarySiteLinks(data = {}) {
   );
   if (cs103?.url) links.push({ href: cs103.url, label: "CS103" });
 
+  const cs454 = [...(data.current_teaching || []), ...(data.teaching || [])].find(
+    (course) => /CS454/i.test(course.title || course.course || "")
+  );
+  if (cs454?.url) links.push({ href: cs454.url, label: "CS454" });
+
   links.push({ href: "for_students.html", label: "For Students" });
 
   if (about.blog?.url) {
