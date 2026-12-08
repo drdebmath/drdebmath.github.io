@@ -7,7 +7,7 @@ import {
   setupGoToTopButton,
   setupPrimaryNav,
   setupSiteSearch,
-} from "./shared.js?v=6482c5e0bc";
+} from "./shared.js?v=315bb9ae75";
 
 const collaboratorData = [
   { name: "John Augustine", uni: "IIT Madras", coords: [12.9915, 80.2337], type: "indian" },
@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
   setupDarkMode();
   setupGoToTopButton();
 
-  fetch("data.json?v=200973ec4a")
+  fetch("data.json?v=21ef9aa754")
     .then((response) => response.json())
     .then((data) => {
       initializePage(data);

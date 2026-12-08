@@ -51,8 +51,8 @@ amber award tags. No shadows, no rounded cards, no decoration that a paper would
 2. `<nav class="site-nav">` with inner `<div class="page-shell flex items-center justify-between gap-3 py-2.5">`.
    The `<ul id="navbar">` is filled by JS via `setupPrimaryNav(data)` from `shared.js`
    — the same links everywhere, in the order `getPrimarySiteLinks` builds them
-   (Home · Research · Publications · Talks · Simulators · Teaching · CS103 · CS454 · For Students · Blog · CV;
-   Research, CS103, CS454, CV and Blog appear only when `data.json` supplies their URLs — the blog is
+   (Home · Research · Publications · Talks · Simulators · Teaching · CS454 · For Students · Blog · CV;
+   Research, CS454, CV and Blog appear only when `data.json` supplies their URLs — the blog is
    `about_me.blog`, also listed in the footer). Links are `.nav-link`; the active page gets
    `.nav-link-active` + `aria-current="page"`. Never hand-build a nav.
 3. Header: `<header class="site-band">` (blue, with the grid), inner `page-shell`.

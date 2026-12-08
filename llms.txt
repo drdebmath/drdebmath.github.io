@@ -105,8 +105,8 @@ My research interests lie in the design and analysis of algorithms for mobile ag
 
 ## Teaching
 
-- [CS103: Introduction to Programming](https://debasishpattanayak.com/IITIJul2026CS103/). IIT Indore, Jul-Nov 2026
 - [CS454/654: Distributed Algorithms for Robots and Agents](https://debasishpattanayak.com/IITIJan2027CS454/). IIT Indore, Jan-Apr 2027
+- [CS103: Introduction to Programming](https://debasishpattanayak.com/IITIJul2026CS103/). IIT Indore, Jul-Nov 2026
 - [CS637: Theory of Computation and Graph Theory](https://debasishpattanayak.com/IITIJan2026CS637). IIT Indore, Jan-Apr 2026
 - [CS103: Introduction to Programming](https://debasishpattanayak.com/IITIJul2025CS103). IIT Indore, July-Nov 2025
 - Artificial Intelligence and Machine Learning (Bachelor). LUISS, Sep-Dec 2021

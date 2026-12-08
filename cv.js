@@ -14,13 +14,13 @@ import {
   setupGoToTopButton,
   setupPrimaryNav,
   setupSiteSearch,
-} from "./shared.js?v=6482c5e0bc";
+} from "./shared.js?v=315bb9ae75";
 
 document.addEventListener("DOMContentLoaded", () => {
   setupDarkMode();
   setupGoToTopButton();
 
-  fetch("data.json?v=200973ec4a")
+  fetch("data.json?v=21ef9aa754")
     .then((response) => response.json())
     .then((data) => initializeCVPage(data))
     .catch((error) => {

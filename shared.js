@@ -994,11 +994,6 @@ export function getPrimarySiteLinks(data = {}) {
     { href: "teaching.html", label: "Teaching" }
   );
 
-  const cs103 = [...(data.current_teaching || []), ...(data.teaching || [])].find(
-    (course) => /CS103/i.test(course.title || course.course || "")
-  );
-  if (cs103?.url) links.push({ href: cs103.url, label: "CS103" });
-
   const cs454 = [...(data.current_teaching || []), ...(data.teaching || [])].find(
     (course) => /CS454/i.test(course.title || course.course || "")
   );
